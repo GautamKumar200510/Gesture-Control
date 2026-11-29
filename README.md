@@ -142,7 +142,7 @@ Without these permissions, the app cannot control Google Slides.
 
 ---
 
-# 🎯 How to Use
+#  How to Use
 
 1. Open Google Slides in Chrome and select the presentation.
 2. Run the Python application and wait for the webcam preview.
