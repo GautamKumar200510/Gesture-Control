@@ -172,7 +172,7 @@ gesture-control/
 
 ---
 
-# 📜 requirements.txt
+#  requirements.txt
 
 ```txt
 mediapipe==0.10.35
