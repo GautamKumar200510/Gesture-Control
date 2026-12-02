@@ -194,7 +194,7 @@ The application:
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 * Swipe gesture recognition
 * Gesture-based laser pointer
