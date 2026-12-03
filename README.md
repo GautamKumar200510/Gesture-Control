@@ -182,7 +182,7 @@ pyautogui>=0.9.54
 
 ---
 
-# 🧩 How It Works
+#  How It Works
 
 The application:
 
