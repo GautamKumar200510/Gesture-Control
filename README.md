@@ -1,4 +1,4 @@
-# Gesture Control Presenter 🖐️
+u# Gesture Control Presenter 🖐️
 
 Control your Google Slides presentations using hand gestures through your laptop camera using Computer Vision and AI.
 
@@ -117,7 +117,7 @@ Press Ctrl+C in terminal to close the application
 ---
 
 
-# 💻 macOS Permission Setup
+#  macOS Permission Setup
 
 For keyboard control to work on macOS:
 
