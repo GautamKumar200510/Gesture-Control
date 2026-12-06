@@ -1,4 +1,4 @@
-Gesture Control Presenter 🖐️
+# Gesture Control Presenter 🖐️
 
 Control your Google Slides presentations using hand gestures through your laptop camera using Computer Vision and AI.
 
@@ -205,7 +205,7 @@ The application:
 
 ---
 
-# 🎓 Learning Outcomes
+#  Learning Outcomes
 
 This project helps students understand:
 
