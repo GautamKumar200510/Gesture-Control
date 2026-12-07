@@ -229,7 +229,7 @@ Use this project during:
 
 ---
 
-# ⚠️ Notes
+#  Notes
 
 * Ensure good lighting conditions
 * Keep hand visible to webcam
