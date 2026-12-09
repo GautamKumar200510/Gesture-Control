@@ -156,7 +156,7 @@ Without these permissions, the app cannot control Google Slides.
 
 ---
 
-# 📂 Project Structure
+#  Project Structure
 
 ```bash
 gesture-control/
