@@ -21,7 +21,7 @@ to detect hand gestures and convert them into presentation controls like:
 
  Control Google Slides using gestures
  Real-time hand tracking using AI
-✅ Works directly from laptop webcam
+ Works directly from laptop webcam
 ✅ No additional hardware required
 ✅ Beginner-friendly AI + Computer Vision project
 
